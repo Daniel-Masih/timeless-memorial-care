@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timeless Memorial Care | Tombstone Cleaning & Memorial Care</title>
+  <meta name="description" content="Respectful tombstone cleaning, memorial care, flower placement, and photo updates across Kitchener, Waterloo, Cambridge, and Southern Ontario." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #07100d;
+      --forest: #0b2418;
+      --forest-soft: #123624;
+      --gold: #c7922b;
+      --gold-light: #e5c06e;
+      --ivory: #fbf6ea;
+      --paper: #fffdf7;
+      --stone: #5e655e;
+      --muted: #6c6257;
+      --line: rgba(199, 146, 43, .28);
+      --white: #ffffff;
+      --shadow: 0 22px 70px rgba(7, 16, 13, .2);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--ivory);
+      line-height: 1.6;
+    }
+
+    img { display: block; max-width: 100%; }
+    figure { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+
+    header {
+      position: fixed;
+      inset: 16px 0 auto;
+      z-index: 20;
+      pointer-events: none;
+    }
+
+    .nav {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 10px 14px;
+      border: 1px solid rgba(229, 192, 110, .4);
+      border-radius: 999px;
+      background: rgba(7, 16, 13, .82);
+      color: var(--white);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 12px 42px rgba(0, 0, 0, .22);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      min-width: 0;
+      gap: 12px;
+      font-family: Cinzel, Georgia, serif;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid rgba(229, 192, 110, .75);
+      box-shadow: 0 0 24px rgba(229, 192, 110, .2);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      color: rgba(255, 255, 255, .82);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #160e04;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .hero {
+      min-height: 94vh;
+      display: grid;
+      align-items: center;
+      position: relative;
+      color: var(--white);
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, #030806 0%, #081910 42%, #020403 100%);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        repeating-linear-gradient(115deg, rgba(229, 192, 110, .08) 0 1px, transparent 1px 96px),
+        radial-gradient(circle at 50% 36%, rgba(229, 192, 110, .24), transparent 34%),
+        linear-gradient(180deg, rgba(255, 255, 255, .04), transparent 48%);
+      opacity: .82;
+      animation: heroAtmosphere 14s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 150px;
+      background: linear-gradient(transparent, var(--ivory));
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      width: min(860px, 100%);
+      padding: 32px 0 74px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hero-logo {
+      width: clamp(164px, 18vw, 210px);
+      height: clamp(164px, 18vw, 210px);
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid rgba(229, 192, 110, .72);
+      box-shadow:
+        0 0 0 12px rgba(229, 192, 110, .045),
+        0 0 0 28px rgba(229, 192, 110, .025),
+        0 0 86px rgba(229, 192, 110, .34);
+      margin: 0 auto 28px;
+      animation: logoFloat 5.8s ease-in-out infinite;
+    }
+
+    .hero-mark-wrap {
+      position: relative;
+      display: inline-grid;
+      place-items: center;
+    }
+
+    .hero-mark-wrap::before,
+    .hero-mark-wrap::after {
+      content: "";
+      position: absolute;
+      inset: -24px;
+      border: 1px solid rgba(229, 192, 110, .26);
+      border-radius: 50%;
+      animation: haloSpin 18s linear infinite;
+      pointer-events: none;
+    }
+
+    .hero-mark-wrap::after {
+      inset: -42px;
+      border-style: dashed;
+      opacity: .5;
+      animation-duration: 28s;
+      animation-direction: reverse;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: .2em;
+      font-weight: 800;
+      font-size: 12px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: Cinzel, Georgia, serif;
+      line-height: 1.08;
+      margin: 0;
+      letter-spacing: .02em;
+    }
+
+    h1 {
+      font-size: clamp(44px, 7vw, 78px);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 span {
+      display: block;
+      color: var(--gold-light);
+      font-size: .34em;
+      letter-spacing: .18em;
+      margin-top: 4px;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 24px auto 34px;
+      color: rgba(255, 255, 255, .88);
+      font-size: clamp(18px, 2.2vw, 22px);
+    }
+
+    .hero-actions,
+    .banner-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 22px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: var(--gold);
+      color: #170f05;
+      box-shadow: 0 14px 34px rgba(199, 146, 43, .28);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, .08);
+      border-color: rgba(255, 255, 255, .28);
+      color: var(--white);
+    }
+
+    .hero-proof {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      width: min(780px, 100%);
+      margin: 34px auto 0;
+    }
+
+    .proof-shot {
+      position: relative;
+      overflow: hidden;
+      min-height: 126px;
+      border: 1px solid rgba(229, 192, 110, .3);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .06);
+      box-shadow: 0 18px 44px rgba(0, 0, 0, .2);
+      animation: riseIn .78s ease both;
+    }
+
+    .proof-shot:nth-child(2) { animation-delay: .08s; }
+    .proof-shot:nth-child(3) { animation-delay: .16s; }
+    .proof-shot:nth-child(4) { animation-delay: .24s; }
+
+    .proof-shot img {
+      width: 100%;
+      height: 100%;
+      min-height: 126px;
+      object-fit: cover;
+      filter: saturate(.92) contrast(1.04);
+      transition: transform .45s ease, filter .45s ease;
+    }
+
+    .proof-shot:hover img {
+      transform: scale(1.08);
+      filter: saturate(1.08) contrast(1.08);
+    }
+
+    .proof-shot span {
+      position: absolute;
+      inset: auto 8px 8px;
+      padding: 6px 8px;
+      border-radius: 999px;
+      background: rgba(7, 16, 13, .78);
+      color: var(--gold-light);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      backdrop-filter: blur(10px);
+    }
+
+    section { padding: 92px 0; }
+    .band-light { background: var(--paper); }
+    .band-dark {
+      background:
+        linear-gradient(180deg, rgba(7, 16, 13, .96), rgba(7, 16, 13, .99)),
+        repeating-linear-gradient(115deg, rgba(229, 192, 110, .06) 0 1px, transparent 1px 86px);
+      color: var(--white);
+    }
+
+    .section-head {
+      width: min(760px, 100%);
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .section-head h2 {
+      color: var(--forest);
+      font-size: clamp(32px, 5vw, 54px);
+      margin-top: 10px;
+    }
+
+    .section-head p {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .band-dark .section-head h2,
+    .band-dark .section-head p {
+      color: var(--white);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .service-card,
+    .contact-card,
+    .quote-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 14px 42px rgba(18, 12, 3, .08);
+    }
+
+    .service-card {
+      display: grid;
+      grid-template-rows: auto auto 1fr auto;
+      min-height: 250px;
+      padding: 22px 18px;
+      transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    }
+
+    .service-card:hover,
+    .contact-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(199, 146, 43, .48);
+      box-shadow: 0 18px 54px rgba(18, 12, 3, .12);
+    }
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+      border-radius: 50%;
+      background: var(--forest);
+      color: var(--gold-light);
+      font-size: 24px;
+      line-height: 1;
+    }
+
+    .service-card h3 {
+      color: var(--forest);
+      font-size: 17px;
+      margin-bottom: 9px;
+    }
+
+    .service-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .price {
+      margin-top: 18px;
+      color: var(--gold);
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .price small {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 46px;
+      align-items: center;
+    }
+
+    .story-copy h2 {
+      color: var(--forest);
+      font-size: clamp(32px, 5vw, 52px);
+      margin-top: 12px;
+    }
+
+    .story-copy p {
+      color: var(--muted);
+      font-size: 18px;
+      margin: 18px 0 0;
+    }
+
+    .feature-photo {
+      position: relative;
+      min-height: 560px;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: var(--forest);
+    }
+
+    .feature-photo img {
+      width: 100%;
+      height: 100%;
+      min-height: 560px;
+      object-fit: cover;
+      transition: transform .7s ease;
+    }
+
+    .feature-photo:hover img {
+      transform: scale(1.045);
+    }
+
+    .photo-label {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      padding: 9px 12px;
+      border-radius: 999px;
+      background: rgba(7, 16, 13, .78);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      backdrop-filter: blur(10px);
+    }
+
+    .gallery {
+      display: grid;
+      gap: 24px;
+    }
+
+    .comparison {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      padding: 14px;
+      border: 1px solid rgba(229, 192, 110, .28);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .06);
+      box-shadow: 0 16px 46px rgba(0, 0, 0, .18);
+      transition: transform .28s ease, border-color .28s ease, background .28s ease;
+    }
+
+    .comparison:hover {
+      transform: translateY(-4px);
+      border-color: rgba(229, 192, 110, .46);
+      background: rgba(255, 255, 255, .08);
+    }
+
+    .comparison.wide {
+      grid-template-columns: 1fr;
+    }
+
+    .comparison-title {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--gold-light);
+      font-family: Cinzel, Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .comparison-title span {
+      color: rgba(255, 255, 255, .74);
+      font-family: Inter, system-ui, sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .compare-shot {
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+      background: #050807;
+      aspect-ratio: 3 / 4;
+    }
+
+    .wide .compare-shot {
+      aspect-ratio: 3 / 1;
+    }
+
+    .compare-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .28s ease;
+    }
+
+    .compare-shot:hover img { transform: scale(1.025); }
+
+    .tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: rgba(7, 16, 13, .82);
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .process {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .process-step {
+      padding: 26px 22px;
+      border-left: 1px solid var(--line);
+      transition: background .28s ease, transform .28s ease;
+    }
+
+    .process-step:hover {
+      background: rgba(199, 146, 43, .06);
+      transform: translateY(-4px);
+    }
+
+    .process-step:first-child { border-left: 0; }
+    .process-step .number {
+      display: block;
+      color: var(--gold);
+      font-family: Cinzel, Georgia, serif;
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .process-step h3 {
+      color: var(--forest);
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .process-step p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .quote-band {
+      padding: 0;
+      background: var(--forest);
+      color: var(--white);
+    }
+
+    .quote-card {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 24px;
+      padding: 42px;
+      background:
+        linear-gradient(135deg, rgba(11, 36, 24, .98), rgba(4, 11, 8, .94)),
+        repeating-linear-gradient(120deg, rgba(229, 192, 110, .08) 0 1px, transparent 1px 76px);
+      color: var(--white);
+      border-color: rgba(229, 192, 110, .36);
+      transform: translateY(48px);
+      box-shadow: var(--shadow);
+    }
+
+    .quote-card h2 {
+      color: var(--gold-light);
+      font-size: clamp(30px, 5vw, 50px);
+      margin-top: 10px;
+    }
+
+    .quote-card p {
+      margin: 14px 0 0;
+      color: rgba(255, 255, 255, .8);
+      font-size: 18px;
+    }
+
+    .contact-section { padding-top: 134px; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .contact-card {
+      padding: 32px;
+    }
+
+    .contact-card h3 {
+      color: var(--forest);
+      font-size: 28px;
+      margin: 10px 0 14px;
+    }
+
+    .phone-big {
+      color: var(--gold);
+      font-family: Cinzel, Georgia, serif;
+      font-size: clamp(34px, 6vw, 56px);
+      font-weight: 700;
+      line-height: 1;
+      margin: 10px 0 18px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 28px 0;
+      background: var(--ink);
+      color: rgba(255, 255, 255, .72);
+      text-align: center;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes heroAtmosphere {
+      from { transform: translate3d(-1%, -1%, 0) scale(1); opacity: .72; }
+      to { transform: translate3d(1%, 1%, 0) scale(1.04); opacity: .9; }
+    }
+
+    @keyframes logoFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes haloSpin {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 1040px) {
+      .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .process { grid-template-columns: repeat(2, 1fr); }
+      .process-step { border-left: 0; border-top: 1px solid var(--line); }
+      .process-step:nth-child(-n+2) { border-top: 0; }
+    }
+
+    @media (max-width: 880px) {
+      .nav-links { display: none; }
+      .split,
+      .quote-card,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .feature-photo,
+      .feature-photo img {
+        min-height: 460px;
+      }
+      .comparison {
+        grid-template-columns: 1fr;
+      }
+      .wide .compare-shot,
+      .compare-shot {
+        aspect-ratio: 4 / 5;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .container { width: min(100% - 28px, 1160px); }
+      header { inset: 10px 0 auto; }
+      .nav { padding: 8px 10px; }
+      .brand {
+        font-size: 11px;
+        letter-spacing: .04em;
+      }
+      .brand img {
+        width: 42px;
+        height: 42px;
+      }
+      .nav-cta { display: none; }
+      .hero {
+        min-height: 88vh;
+      }
+      .hero-content { padding: 92px 0 72px; }
+      .hero-logo {
+        width: 150px;
+        height: 150px;
+      }
+      .hero-proof {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .proof-shot,
+      .proof-shot img {
+        min-height: 112px;
+      }
+      section { padding: 64px 0; }
+      .services,
+      .process {
+        grid-template-columns: 1fr;
+      }
+      .process-step,
+      .process-step:nth-child(-n+2) {
+        border-left: 0;
+        border-top: 1px solid var(--line);
+      }
+      .process-step:first-child { border-top: 0; }
+      .service-card,
+      .contact-card,
+      .quote-card {
+        padding: 24px;
+      }
+      .feature-photo,
+      .feature-photo img {
+        min-height: 380px;
+      }
+      .comparison-title {
+        display: block;
+      }
+      .comparison-title span {
+        display: block;
+        margin-top: 4px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Timeless Memorial Care home">
+        <img src="assets/timeless/logo.png" alt="Timeless Memorial Care logo" />
+        <span>Timeless Memorial Care</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#gallery">Before &amp; After</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="tel:2262180468">Call 226-218-0468</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-mark-wrap">
+          <img class="hero-logo" src="assets/timeless/logo.png" alt="Timeless Memorial Care logo" />
+        </div>
+        <div class="eyebrow">Professional care for every memory</div>
+        <h1>Timeless <span>Memorial Care</span></h1>
+        <p>Respectful tombstone cleaning, flower placement, photo updates, and seasonal memorial care for families across Southern Ontario.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:2262180468">Book a Visit</a>
+          <a class="btn btn-secondary" href="#gallery">See Results</a>
+        </div>
+        <div class="hero-proof" aria-label="Memorial care preview photos">
+          <figure class="proof-shot">
+            <img src="assets/timeless/thompson-after.jpeg" alt="Cleaned upright memorial preview" />
+            <span>Cleaning</span>
+          </figure>
+          <figure class="proof-shot">
+            <img src="assets/timeless/anderson-after.jpeg" alt="Cleared flat memorial marker preview" />
+            <span>Snow Care</span>
+          </figure>
+          <figure class="proof-shot">
+            <img src="assets/timeless/johnson-after.jpeg" alt="Fall memorial care preview" />
+            <span>Seasonal</span>
+          </figure>
+          <figure class="proof-shot">
+            <img src="assets/timeless/anderson-thomas-after.jpeg" alt="Memorial after ivy removal preview" />
+            <span>Restored</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="band-light">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Our Services</div>
+          <h2>Thoughtful care, clearly priced.</h2>
+          <p>Choose a single visit or request ongoing seasonal support. Every service is handled with care, respect, and attention to detail.</p>
+        </div>
+        <div class="services">
+          <article class="service-card reveal">
+            <div class="icon">▱</div>
+            <h3>Basic Tombstone Cleaning</h3>
+            <p>Gentle cleaning with safe methods, debris removal, and before and after photos.</p>
+            <div class="price"><small>Starting at</small>$120</div>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon">⌁</div>
+            <h3>Grass &amp; Weed Maintenance</h3>
+            <p>Tombstone cleaning, weed removal, grass trimming, and surrounding memorial care.</p>
+            <div class="price"><small>Starting at</small>$160</div>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon">✿</div>
+            <h3>Flower Placement</h3>
+            <p>Fresh flowers placed at the gravesite with photo confirmation provided.</p>
+            <div class="price"><small>Starting at</small>$40</div>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon">▣</div>
+            <h3>Photo Update Service</h3>
+            <p>Current memorial photos for families living out of town or planning care.</p>
+            <div class="price"><small>Starting at</small>$30</div>
+          </article>
+          <article class="service-card reveal">
+            <div class="icon">❄</div>
+            <h3>Seasonal Memorial Care</h3>
+            <p>Spring cleanup, fall maintenance, winter snow clearing, and custom visits.</p>
+            <div class="price"><small>Custom</small>Quote</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-light">
+      <div class="container split">
+        <div class="story-copy reveal">
+          <div class="eyebrow">Respectful, visible care</div>
+          <h2>Restoring beauty while honoring the person remembered.</h2>
+          <p>Memorials naturally collect growth, weathering, leaves, snow, and debris. Timeless Memorial Care brings a gentle, detail-focused approach so families can see the difference without being there in person.</p>
+          <p>Every visit is documented with clear photos, so you know the care was completed and the memorial was treated with respect.</p>
+        </div>
+        <figure class="feature-photo reveal">
+          <img src="assets/timeless/thompson-after.jpeg" alt="Cleaned memorial after care service" />
+          <figcaption class="photo-label">After professional care</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="gallery" class="band-dark">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Before &amp; After</div>
+          <h2>The difference is in the care.</h2>
+          <p>Real examples of memorial cleaning, seasonal cleanup, and photo documentation using the new Timeless Memorial Care image set.</p>
+        </div>
+
+        <div class="gallery">
+          <article class="comparison reveal">
+            <div class="comparison-title">James E. Wilson <span>Snow and seasonal cleaning</span></div>
+            <figure class="compare-shot">
+              <img src="assets/timeless/wilson-before.jpeg" alt="James E. Wilson memorial before cleaning with snow and buildup" />
+              <figcaption class="tag">Before</figcaption>
+            </figure>
+            <figure class="compare-shot">
+              <img src="assets/timeless/wilson-after.jpeg" alt="James E. Wilson memorial after cleaning" />
+              <figcaption class="tag">After</figcaption>
+            </figure>
+          </article>
+
+          <article class="comparison reveal">
+            <div class="comparison-title">Richard J. Thompson <span>Stone cleaning and refresh</span></div>
+            <figure class="compare-shot">
+              <img src="assets/timeless/thompson-before.jpeg" alt="Richard J. Thompson memorial before cleaning" />
+              <figcaption class="tag">Before</figcaption>
+            </figure>
+            <figure class="compare-shot">
+              <img src="assets/timeless/thompson-after.jpeg" alt="Richard J. Thompson memorial after cleaning" />
+              <figcaption class="tag">After</figcaption>
+            </figure>
+          </article>
+
+          <article class="comparison wide reveal">
+            <div class="comparison-title">John R. Anderson <span>Flat marker snow clearing</span></div>
+            <figure class="compare-shot">
+              <img src="assets/timeless/anderson-before.jpeg" alt="John R. Anderson marker before snow clearing" />
+              <figcaption class="tag">Before</figcaption>
+            </figure>
+            <figure class="compare-shot">
+              <img src="assets/timeless/anderson-after.jpeg" alt="John R. Anderson marker after snow clearing" />
+              <figcaption class="tag">After</figcaption>
+            </figure>
+          </article>
+
+          <article class="comparison reveal">
+            <div class="comparison-title">Mary E. Johnson <span>Fall cleanup and washing</span></div>
+            <figure class="compare-shot">
+              <img src="assets/timeless/johnson-before.jpeg" alt="Mary E. Johnson memorial before fall cleaning" />
+              <figcaption class="tag">Before</figcaption>
+            </figure>
+            <figure class="compare-shot">
+              <img src="assets/timeless/johnson-after.jpeg" alt="Mary E. Johnson memorial after fall cleaning" />
+              <figcaption class="tag">After</figcaption>
+            </figure>
+          </article>
+
+          <article class="comparison reveal">
+            <div class="comparison-title">Thomas W. Anderson <span>Ivy, moss, and growth removal</span></div>
+            <figure class="compare-shot">
+              <img src="assets/timeless/anderson-thomas-before.jpeg" alt="Thomas W. Anderson memorial before ivy and moss removal" />
+              <figcaption class="tag">Before</figcaption>
+            </figure>
+            <figure class="compare-shot">
+              <img src="assets/timeless/anderson-thomas-after.jpeg" alt="Thomas W. Anderson memorial after ivy and moss removal" />
+              <figcaption class="tag">After</figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="band-light">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Our Process</div>
+          <h2>Simple. Respectful. Reliable.</h2>
+          <p>Clear communication from first contact to final photo update.</p>
+        </div>
+        <div class="process">
+          <article class="process-step reveal">
+            <span class="number">1</span>
+            <h3>Contact Us</h3>
+            <p>Call, text, or email with the memorial location and care needed.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="number">2</span>
+            <h3>Schedule a Visit</h3>
+            <p>We confirm the service, cemetery details, timing, and quote.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="number">3</span>
+            <h3>We Do the Work</h3>
+            <p>Professional memorial care is completed with attention to every detail.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="number">4</span>
+            <h3>Photo Update</h3>
+            <p>Before and after photos are sent so you can see the completed care.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container">
+        <div class="quote-card reveal">
+          <div>
+            <div class="eyebrow">Every Memory Deserves Care</div>
+            <h2>Honoring memories with compassion.</h2>
+            <p>Whether you live nearby or far away, your loved one's memorial is cared for like our own family.</p>
+          </div>
+          <div class="banner-actions">
+            <a class="btn btn-primary" href="#contact">Request a Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section band-light">
+      <div class="container contact-grid">
+        <div class="contact-card reveal">
+          <div class="eyebrow">Contact Us</div>
+          <h3>Ready to schedule care?</h3>
+          <div class="phone-big">226-218-0468</div>
+          <div class="contact-list">
+            <a href="mailto:timelessmemorialcare@gmail.com">timelessmemorialcare@gmail.com</a>
+            <span>Kitchener, Waterloo, Cambridge and surrounding areas</span>
+          </div>
+        </div>
+        <div class="contact-card reveal">
+          <div class="eyebrow">Service Area</div>
+          <h3>Proudly serving Southern Ontario</h3>
+          <p>Kitchener, Waterloo, Cambridge, Guelph, Brantford, Woodstock, Hamilton and nearby communities.</p>
+          <a class="btn btn-primary" href="mailto:timelessmemorialcare@gmail.com?subject=Memorial%20Care%20Request">Email Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Timeless Memorial Care. All services include care, respect, and attention to detail.</div>
+  </footer>
+  <script>
+    const revealItems = document.querySelectorAll('.reveal');
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.14 });
+
+      revealItems.forEach((item, index) => {
+        item.style.transitionDelay = `${Math.min(index % 5, 4) * 70}ms`;
+        observer.observe(item);
+      });
+    } else {
+      revealItems.forEach((item) => item.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
